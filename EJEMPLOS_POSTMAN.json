@@ -1,0 +1,76 @@
+{
+  "info": {
+    "name": "Radio Deportes - Premier League API",
+    "description": "Colección de ejemplos para probar la API REST"
+  },
+  "requests": [
+    {
+      "name": "Crear jugador",
+      "method": "POST",
+      "url": "http://localhost:3000/player",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "name": "Cristiano Ronaldo",
+        "country": "Portugal",
+        "age": 39,
+        "lastEnglishTeam": "Manchester United",
+        "isRetired": false,
+        "position": "Delantero",
+        "isFACupWinner": true,
+        "weightInKilos": 84,
+        "heightInCentimeters": 187
+      }
+    },
+    {
+      "name": "Crear otro jugador",
+      "method": "POST",
+      "url": "http://localhost:3000/player",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "name": "Lionel Messi",
+        "country": "Argentina",
+        "age": 37,
+        "lastEnglishTeam": "N/A",
+        "isRetired": false,
+        "position": "Delantero",
+        "isFACupWinner": false,
+        "weightInKilos": 72,
+        "heightInCentimeters": 170
+      }
+    },
+    {
+      "name": "Obtener todos los jugadores",
+      "method": "GET",
+      "url": "http://localhost:3000/players",
+      "headers": {}
+    },
+    {
+      "name": "Obtener jugador por ID",
+      "method": "GET",
+      "url": "http://localhost:3000/player/{REEMPLAZAR_CON_ID}/get",
+      "headers": {}
+    },
+    {
+      "name": "Actualizar jugador",
+      "method": "PUT",
+      "url": "http://localhost:3000/player/{REEMPLAZAR_CON_ID}/update",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "age": 40,
+        "isRetired": true
+      }
+    },
+    {
+      "name": "Eliminar jugador",
+      "method": "DELETE",
+      "url": "http://localhost:3000/player/{REEMPLAZAR_CON_ID}/delete",
+      "headers": {}
+    }
+  ]
+}
